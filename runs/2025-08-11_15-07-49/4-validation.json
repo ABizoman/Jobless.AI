@@ -1,0 +1,12 @@
+{
+  "issues": [
+    {
+      "selector": "#ed097708-dc0d-4601-8681-87fc033e163a",
+      "issue": "High confidence mapping but field is empty"
+    },
+    {
+      "selector": "#43cb6441-7f5f-4e10-83e9-82dd1b472ef4",
+      "issue": "Could not validate field: Page.input_value: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': '#43cb6441-7f5f-4e10-83e9-82dd1b472ef4' is not a valid selector.\n    at query (<anonymous>:5006:41)\n    at <anonymous>:5016:7\n    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)\n    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)\n    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)\n    at <anonymous>:4831:29\n    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)\n    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)\n    at Object.query (<anonymous>:5038:44)\n    at <anonymous>:4996:21\nCall log:\n  - waiting for locator(\"#43cb6441-7f5f-4e10-83e9-82dd1b472ef4\")\n"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "mappings": [
+    {
+      "selector": "#_systemfield_name",
+      "target_field": "firstName",
+      "confidence": 0.9
+    },
+    {
+      "selector": "#_systemfield_name",
+      "target_field": "lastName",
+      "confidence": 0.9
+    },
+    {
+      "selector": "#_systemfield_email",
+      "target_field": "email",
+      "confidence": 1.0
+    },
+    {
+      "selector": "#f97fcb39-1241-4843-962d-3fb3eb11465b",
+      "target_field": "phone",
+      "confidence": 1.0
+    },
+    {
+      "selector": "#_systemfield_resume",
+      "target_field": "resumeUpload",
+      "confidence": 1.0
+    },
+    {
+      "selector": "#ed097708-dc0d-4601-8681-87fc033e163a",
+      "target_field": "linkedin",
+      "confidence": 0.7
+    },
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "target_field": "location",
+      "confidence": 0.6
+    },
+    {
+      "selector": "#\\34 3cb6441-7f5f-4e10-83e9-82dd1b472ef4",
+      "target_field": "coverLetter",
+      "confidence": 0.95
+    }
+  ],
+  "coverLetter": "Dear Hiring Team,\n\nI am Othman Achki, a BSc Computer Science student at Durham University with hands-on experience in React Native, Supabase, and the OpenAI API. I am excited to apply for the Software Engineer, AI Intern position at Notion. I am passionate about AI technologies and eager to contribute to Notion's innovative projects, especially in AI. I am confident my skills and enthusiasm align well with this internship opportunity.\n\nThank you for considering my application.\n\nBest regards,\nOthman Achki",
+  "unmatched": [
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "reason": "File input without name or label, likely duplicate or unclear purpose"
+    },
+    {
+      "selector": "#e31ce4ec-403c-468c-8cfb-9c01cfe78ff1_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d-labeled-radio-0",
+      "reason": "Pronouns field - no matching targetField in schema"
+    },
+    {
+      "selector": "#e31ce4ec-403c-468c-8cfb-9c01cfe78ff1_afc59559-843b-4fe0-b457-4ab5002292da-labeled-radio-0",
+      "reason": "Sponsorship type - no matching targetField in schema"
+    },
+    {
+      "selector": "#e31ce4ec-403c-468c-8cfb-9c01cfe78ff1_c9e185e2-8510-47fd-ba61-b108015c1886-labeled-radio-0",
+      "reason": "Visa sponsorship status - no matching targetField in schema"
+    },
+    {
+      "selector": "#e31ce4ec-403c-468c-8cfb-9c01cfe78ff1_f5130ffc-0a02-48f7-9eb6-005b87a8c29c-labeled-checkbox-0",
+      "reason": "Relocation location checkbox - no matching targetField in schema"
+    },
+    {
+      "selector": "#e31ce4ec-403c-468c-8cfb-9c01cfe78ff1_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-0",
+      "reason": "How did you hear about this opportunity - no matching targetField in schema"
+    },
+    {
+      "selector": "#e31ce4ec-403c-468c-8cfb-9c01cfe78ff1_0627b2e2-14fb-4855-89a3-b63201b23a4c-labeled-radio-0",
+      "reason": "Number of prior internships - no matching targetField in schema"
+    },
+    {
+      "selector": "#\\31 8d7035f-2d13-482d-b392-4ad88d7d18ea",
+      "reason": "AI experience textarea - no matching targetField in schema"
+    },
+    {
+      "selector": "#\\38 36d7114-6c41-40bb-933a-faf060561cdd",
+      "reason": "AI technologies textarea - no matching targetField in schema"
+    },
+    {
+      "selector": "#\\31 63ab1b0-bf90-4961-8094-35bf6a36d8dc",
+      "reason": "Github Link - no matching targetField in schema"
+    },
+    {
+      "selector": "#\\35 6bca353-4462-4893-8ecc-22232d92e092",
+      "reason": "School - no matching targetField in schema"
+    },
+    {
+      "selector": "div:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "reason": "Graduation Date - no matching targetField in schema"
+    },
+    {
+      "selector": "#e31ce4ec-403c-468c-8cfb-9c01cfe78ff1_7c095807-b3cf-4f2e-aa22-4315d37c1fcf-labeled-checkbox-0",
+      "reason": "Degree Type checkbox - no matching targetField in schema"
+    },
+    {
+      "selector": "#\\37 de29483-5700-4c88-b09b-685e309da3aa__systemfield_eeoc_gender-labeled-radio-0",
+      "reason": "EEOC Gender - no matching targetField in schema"
+    },
+    {
+      "selector": "#\\37 de29483-5700-4c88-b09b-685e309da3aa__systemfield_eeoc_race-labeled-radio-0",
+      "reason": "EEOC Race - no matching targetField in schema"
+    },
+    {
+      "selector": "#\\37 de29483-5700-4c88-b09b-685e309da3aa__systemfield_eeoc_veteran_status-labeled-radio-0",
+      "reason": "EEOC Veteran Status - no matching targetField in schema"
+    },
+    {
+      "selector": "#g-recaptcha-response-100000",
+      "reason": "Captcha field - no mapping required"
+    }
+  ],
+  "meta": {
+    "atsGuess": "unknown",
+    "notes": "Form fields mostly have generated UUID names except for a few system fields. The form includes many diversity and legal compliance questions not mapped here. Cover letter field detected and a tailored letter was generated."
+  }
+}

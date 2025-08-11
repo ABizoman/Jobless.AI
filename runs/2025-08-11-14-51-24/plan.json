@@ -1,0 +1,132 @@
+{
+  "mappings": [
+    {
+      "selector": "#_systemfield_name",
+      "value": "Applicant Name",
+      "action": "fill"
+    },
+    {
+      "selector": "#_systemfield_email",
+      "value": "applicant@example.com",
+      "action": "fill"
+    },
+    {
+      "selector": "#f97fcb39-1241-4843-962d-3fb3eb11465b",
+      "value": "555-555-5555",
+      "action": "fill"
+    },
+    {
+      "selector": "#_systemfield_resume",
+      "value": "resume.pdf",
+      "action": "upload"
+    },
+    {
+      "selector": "#ed097708-dc0d-4601-8681-87fc033e163a",
+      "value": "https://www.linkedin.com/in/applicant",
+      "action": "fill"
+    },
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "value": "San Francisco",
+      "action": "fill"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d-labeled-radio-0",
+      "value": "He/Him",
+      "action": "click"
+    },
+    {
+      "selector": "input[name=\"a9500a60-da55-4372-b04a-93738c96faed\"]",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "input[name=\"\\38 65eb320-0587-4822-a102-a69665ccdfc3\"]",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_afc59559-843b-4fe0-b457-4ab5002292da-labeled-radio-2",
+      "value": "None",
+      "action": "click"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_c9e185e2-8510-47fd-ba61-b108015c1886-labeled-radio-3",
+      "value": "None",
+      "action": "click"
+    },
+    {
+      "selector": "input[name=\"\\32 51720e8-b32b-4fe3-8c5e-8e2aa14c5caf\"]",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_f5130ffc-0a02-48f7-9eb6-005b87a8c29c-labeled-checkbox-0",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_f5130ffc-0a02-48f7-9eb6-005b87a8c29c-labeled-checkbox-1",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-0",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_0627b2e2-14fb-4855-89a3-b63201b23a4c-labeled-radio-1",
+      "value": "1",
+      "action": "click"
+    },
+    {
+      "selector": "input[name=\"a46703a8-d8ec-483e-8574-60b3e3556cae\"]",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "input[name=\"\\38 d2c1bab-fbee-43c0-9543-9f2d6491a4ec\"]",
+      "value": "true",
+      "action": "click"
+    },
+    {
+      "selector": "#\\31 8d7035f-2d13-482d-b392-4ad88d7d18ea",
+      "value": "Passionate software engineer with experience in AI agents, JavaScript, TypeScript, and Playwright. Developed and prototyped AI features using LLMs and embeddings, demonstrating strong problem-solving skills and adaptability in dynamic environments.",
+      "action": "fill"
+    },
+    {
+      "selector": "#\\38 36d7114-6c41-40bb-933a-faf060561cdd",
+      "value": "JavaScript, TypeScript, Playwright, AI agents, LLMs, Embeddings, Python",
+      "action": "fill"
+    },
+    {
+      "selector": "#\\34 3cb6441-7f5f-4e10-83e9-82dd1b472ef4",
+      "value": "I want to work at Notion because I am passionate about building software that empowers users to solve complex problems. Notion's commitment to design, craft, and innovation in AI aligns with my interests and skills. I am excited to contribute to a diverse and creative team and help shape the future of Notion's AI products.",
+      "action": "fill"
+    },
+    {
+      "selector": "#\\31 63ab1b0-bf90-4961-8094-35bf6a36d8dc",
+      "value": "https://github.com/applicant",
+      "action": "fill"
+    },
+    {
+      "selector": "#\\35 6bca353-4462-4893-8ecc-22232d92e092",
+      "value": "University Name",
+      "action": "fill"
+    },
+    {
+      "selector": "div:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "value": "2027-06-01",
+      "action": "fill"
+    },
+    {
+      "selector": "#dd8eaa1e-10ac-4bf8-b3b3-18ab49618ead_7c095807-b3cf-4f2e-aa22-4315d37c1fcf-labeled-checkbox-0",
+      "value": "true",
+      "action": "click"
+    }
+  ],
+  "transforms": [],
+  "coverLetter": "I am excited to apply for the Software Engineer, AI Intern position at Notion. With my passion for software engineering, experience in JavaScript/TypeScript, Playwright, and AI agents, and my enthusiasm for building impactful AI projects, I believe I would be a great fit for your team. I am eager to contribute to Notion's mission of empowering users through innovative software and to learn from the talented mentors during this internship.",
+  "unmatched": []
+}

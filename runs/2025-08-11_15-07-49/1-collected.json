@@ -1,0 +1,656 @@
+{
+  "cv": {
+    "rawText": "Othman ACHKI - Durham University BSc Computer Science student with React Native, Supabase, OpenAI API experience"
+  },
+  "profile": {
+    "first_name": "Othman",
+    "last_name": "Achki",
+    "email": "othman.achki@durham.ac.uk",
+    "phone": "+44 7824 415916",
+    "location": "Durham, UK",
+    "linkedin": null,
+    "website": null
+  },
+  "job": {
+    "pageText": "Software Engineer, AI Intern (Summer 2026)\nLocation\n\nSan Francisco, California, New York, New York\n\nEmployment Type\n\nIntern\n\nLocation Type\n\nHybrid\n\nDepartment\n\nUniversity\n\nOverview\nApplication\nAutofill from resume\n\nUpload your resume here to autofill key application fields.\n\nUpload file\nFull Name\nEmail\nPhone\nResume\nUpload File\n\nor drag and drop here\n\nLinkedIn Profile\nCurrent Location\nWhat pronouns would you like our team to use when addressing you?\nHe/Him\nShe/Her\nThey/Them\nPrefer not to say\nNot represented here\nAre you authorized to work lawfully in the United States?\nYes\nNo\nNotion is an in person company, and currently requires its employees to come to the office for two Anchor Days (Mondays & Thursdays) and requests that employees spend the majority of their week in the office (including a third day). Notion reserves the right to adjust these requirements, and wants to ensure that you understand that we prioritize your presence for the magic of in person collaboration. Notion will consider requests for accommodation to this policy, and, upon request, will work with employees to explore a reasonable accommodation for physical or mental disabilities or other reasons recognized by applicable law. Please confirm that you have read and understand Notion\u2019s in office requirements and policy.\nYes\nNo\nFor this specific internship, will you require any of the below sponsorship for employment?\nJ1\nF1\nNone\nOther\nWill you now or at any time in the future require sponsorship for employment visa status (e.g. H1B, OPT)?\nOPT\nH1B\nTN\nNone\nOther\nThis role requires that you are willing to relocate to one of the following locations New York, NY, USA or San Francisco, CA, USA. Please confirm that you are willing to relocate for this role?\nYes\nNo\nPlease indicate all of the locations that you would be interested in relocating to for this position.\nNew York, NY\nSan Francisco, CA\nHow did you hear about this opportunity? (select all that apply)\nLinkedIn\nGlassdoor\nNotion Blog\nNotion Employee\nNotion Website\nBillboard/Outdoor Ads\nConference or Meetup\nHow many prior internships have you had?\n0\n1\n2\n3+\nDo you have experience with LLMs?\nYes\nNo\nHave you built a personal project using LLM\u2019s?\nYes\nNo\nPlease describe your AI experience.\nWhat are some AI specific technologies you are comfortable with?\nWhy do you want to work at Notion?\nGithub Link\nSchool\nGraduation Date\nDegree Type\nUndergraduate/Bachelors\nMaster's\nPhD\nMBA\n\nU.S. EQUAL EMPLOYMENT OPPORTUNITY INFORMATION \u00a0\u00a0(Completion is voluntary and will not subject you to adverse treatment)\n\nNotion provides equal employment opportunities to applicants and employees without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, or disability.\n\nWe invite all applicants to voluntarily self-identify their race, ethnicity, and gender. Submission of the information on this form is strictly voluntary and refusal to provide it will not subject you to any adverse treatment. Information obtained will be retained in a confidential file and separate from personnel records. This information may only be used in accordance with the provision of applicable federal laws, executive orders, and regulations. If you want more information about any of the sections, please check with a company representative.\n\nGender\n\nInput gender\n\nMale\nFemale\nDecline to self-identify\nRace\n\nHispanic or Latino - A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin regardless of race.\n\nWhite (Not Hispanic or Latino) - A person having origins in any of the original peoples of Europe, the Middle East, or North Africa.\n\nBlack or African American (Not Hispanic or Latino) - A person having origins in any of the black racial groups of Africa.\n\nNative Hawaiian or Other Pacific Islander (Not Hispanic or Latino) - A person having origins in any of the peoples of Hawaii, Guam, Samoa, or other Pacific Islands.\n\nAsian (Not Hispanic or Latino) - A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian Subcontinent, including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam.\n\nAmerican Indian or Alaska Native (Not Hispanic or Latino) - A person having origins in any of the original peoples of North and South America (including Central America), and who maintain tribal affiliation or community attachment.\n\nTwo or More Races (Not Hispanic or Latino) - All persons who identify with more than one of the above five races.\n\nHispanic or Latino\nWhite (Not Hispanic or Latino)\nBlack or African American (Not Hispanic or Latino)\nNative Hawaiian or Other Pacific Islander (Not Hispanic or Latino)\nAsian (Not Hispanic or Latino)\nAmerican Indian or Alaska Native (Not Hispanic or Latino)\nTwo or More Races (Not Hispanic or Latino)\nDecline to self-identify\n\nSELF-IDENTIFICATION OF VETERAN STATUS \u00a0(Completion is voluntary and will not subject you to adverse treatment)\n\nIf you believe that you belong to any of the following categories of protected veterans, please indicate by making the appropriate selection\n\nDisabled veteran \u2013 A veteran who served on active duty in the U.S. military and is entitled to disability compensation (or who but for the receipt of military retired pay would be entitled to disability compensation) under laws administered by the Secretary of Veterans Affairs, or was discharged or released from active duty because of a service-connected disability\n\nRecently separated veteran \u2013 A veteran separated during the three-year period beginning on the date of the veteran's discharge or release from active duty in the U.S military, ground, naval, or air service\n\nActive duty wartime or campaign badge veteran \u2013 A veteran who served on active duty in the U.S. military during a war, or in a campaign or expedition for which a campaign badge was authorized under the laws administered by the Department of Defense\n\nArmed forces service medal veteran - Armed forces service medal veteran \u2013 A veteran who, while serving on active duty in the U.S. military ground, naval, or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985 (61 Fed. Reg. 1209).\n\nVeteran Status\nI identify as one or more of the classifications of protected veteran listed above\nI am not a protected veteran\nI decline to self-identify for protected veteran status\nRecruiting Privacy Policy\nSubmit Application\n\nThis site is protected by reCAPTCHA and the Google\u00a0Privacy Policy and\u00a0Terms of Service apply.\n\nPowered by\u00a0\n\nPrivacy PolicySecurityVulnerability Disclosure"
+  },
+  "form": {
+    "inputs": [
+      {
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "type": "file",
+        "name": "",
+        "labels": [],
+        "placeholder": ""
+      },
+      {
+        "selector": "#_systemfield_name",
+        "tag": "input",
+        "type": "text",
+        "name": "_systemfield_name",
+        "labels": [
+          "Full Name",
+          "Type here..."
+        ],
+        "placeholder": "Type here..."
+      },
+      {
+        "selector": "#_systemfield_email",
+        "tag": "input",
+        "type": "email",
+        "name": "_systemfield_email",
+        "labels": [
+          "Email",
+          "hello@example.com..."
+        ],
+        "placeholder": "hello@example.com..."
+      },
+      {
+        "selector": "#f97fcb39-1241-4843-962d-3fb3eb11465b",
+        "tag": "input",
+        "type": "tel",
+        "name": "f97fcb39-1241-4843-962d-3fb3eb11465b",
+        "labels": [
+          "Phone",
+          "1-415-555-1234..."
+        ],
+        "placeholder": "1-415-555-1234..."
+      },
+      {
+        "selector": "#_systemfield_resume",
+        "tag": "input",
+        "type": "file",
+        "name": "",
+        "labels": [
+          "Resume"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#ed097708-dc0d-4601-8681-87fc033e163a",
+        "tag": "input",
+        "type": "text",
+        "name": "ed097708-dc0d-4601-8681-87fc033e163a",
+        "labels": [
+          "LinkedIn Profile",
+          "Type here..."
+        ],
+        "placeholder": "Type here..."
+      },
+      {
+        "selector": "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "labels": [
+          "Start typing..."
+        ],
+        "placeholder": "Start typing..."
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d-labeled-radio-0",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d",
+        "labels": [
+          "He/Him"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d-labeled-radio-1",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d",
+        "labels": [
+          "She/Her"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d-labeled-radio-2",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d",
+        "labels": [
+          "They/Them"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d-labeled-radio-3",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d",
+        "labels": [
+          "Prefer not to say"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d-labeled-radio-4",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_4bb4a068-a8d1-4dce-9c65-dd5dfc7ddb4d",
+        "labels": [
+          "Not represented here"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "input[name=\"a9500a60-da55-4372-b04a-93738c96faed\"]",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "a9500a60-da55-4372-b04a-93738c96faed",
+        "labels": [],
+        "placeholder": ""
+      },
+      {
+        "selector": "input[name=\"865eb320-0587-4822-a102-a69665ccdfc3\"]",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "865eb320-0587-4822-a102-a69665ccdfc3",
+        "labels": [],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da-labeled-radio-0",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da",
+        "labels": [
+          "J1"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da-labeled-radio-1",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da",
+        "labels": [
+          "F1"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da-labeled-radio-2",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da",
+        "labels": [
+          "None"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da-labeled-radio-3",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_afc59559-843b-4fe0-b457-4ab5002292da",
+        "labels": [
+          "Other"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886-labeled-radio-0",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886",
+        "labels": [
+          "OPT"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886-labeled-radio-1",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886",
+        "labels": [
+          "H1B"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886-labeled-radio-2",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886",
+        "labels": [
+          "TN"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886-labeled-radio-3",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886",
+        "labels": [
+          "None"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886-labeled-radio-4",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_c9e185e2-8510-47fd-ba61-b108015c1886",
+        "labels": [
+          "Other"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "input[name=\"251720e8-b32b-4fe3-8c5e-8e2aa14c5caf\"]",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "251720e8-b32b-4fe3-8c5e-8e2aa14c5caf",
+        "labels": [],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_f5130ffc-0a02-48f7-9eb6-005b87a8c29c-labeled-checkbox-0",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "New York, NY",
+        "labels": [
+          "New York, NY"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_f5130ffc-0a02-48f7-9eb6-005b87a8c29c-labeled-checkbox-1",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "San Francisco, CA",
+        "labels": [
+          "San Francisco, CA"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-0",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "LinkedIn",
+        "labels": [
+          "LinkedIn"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-1",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Glassdoor",
+        "labels": [
+          "Glassdoor"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-2",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Notion Blog",
+        "labels": [
+          "Notion Blog"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-3",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Notion Employee",
+        "labels": [
+          "Notion Employee"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-4",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Notion Website",
+        "labels": [
+          "Notion Website"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-5",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Billboard/Outdoor Ads",
+        "labels": [
+          "Billboard/Outdoor Ads"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_44ae42e7-f94d-41d8-9067-2af1df2352f6-labeled-checkbox-6",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Conference or Meetup",
+        "labels": [
+          "Conference or Meetup"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c-labeled-radio-0",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c",
+        "labels": [
+          "0"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c-labeled-radio-1",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c",
+        "labels": [
+          "1"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c-labeled-radio-2",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c",
+        "labels": [
+          "2"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c-labeled-radio-3",
+        "tag": "input",
+        "type": "radio",
+        "name": "1d808023-6e83-47a4-9768-205cf82f27cd_0627b2e2-14fb-4855-89a3-b63201b23a4c",
+        "labels": [
+          "3+"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "input[name=\"a46703a8-d8ec-483e-8574-60b3e3556cae\"]",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "a46703a8-d8ec-483e-8574-60b3e3556cae",
+        "labels": [],
+        "placeholder": ""
+      },
+      {
+        "selector": "input[name=\"8d2c1bab-fbee-43c0-9543-9f2d6491a4ec\"]",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "8d2c1bab-fbee-43c0-9543-9f2d6491a4ec",
+        "labels": [],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 8d7035f-2d13-482d-b392-4ad88d7d18ea",
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "18d7035f-2d13-482d-b392-4ad88d7d18ea",
+        "labels": [
+          "Please describe your AI experience.",
+          "Type here..."
+        ],
+        "placeholder": "Type here..."
+      },
+      {
+        "selector": "#\\38 36d7114-6c41-40bb-933a-faf060561cdd",
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "836d7114-6c41-40bb-933a-faf060561cdd",
+        "labels": [
+          "What are some AI specific technologies you are comfortable with?",
+          "Type here..."
+        ],
+        "placeholder": "Type here..."
+      },
+      {
+        "selector": "#\\34 3cb6441-7f5f-4e10-83e9-82dd1b472ef4",
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "43cb6441-7f5f-4e10-83e9-82dd1b472ef4",
+        "labels": [
+          "Why do you want to work at Notion?",
+          "Type here..."
+        ],
+        "placeholder": "Type here..."
+      },
+      {
+        "selector": "#\\31 63ab1b0-bf90-4961-8094-35bf6a36d8dc",
+        "tag": "input",
+        "type": "text",
+        "name": "163ab1b0-bf90-4961-8094-35bf6a36d8dc",
+        "labels": [
+          "Github Link",
+          "Type here..."
+        ],
+        "placeholder": "Type here..."
+      },
+      {
+        "selector": "#\\35 6bca353-4462-4893-8ecc-22232d92e092",
+        "tag": "input",
+        "type": "text",
+        "name": "56bca353-4462-4893-8ecc-22232d92e092",
+        "labels": [
+          "School",
+          "Type here..."
+        ],
+        "placeholder": "Type here..."
+      },
+      {
+        "selector": "div:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "labels": [
+          "Pick date..."
+        ],
+        "placeholder": "Pick date..."
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_7c095807-b3cf-4f2e-aa22-4315d37c1fcf-labeled-checkbox-0",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Undergraduate/Bachelors",
+        "labels": [
+          "Undergraduate/Bachelors"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_7c095807-b3cf-4f2e-aa22-4315d37c1fcf-labeled-checkbox-1",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "Master's",
+        "labels": [
+          "Master's"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_7c095807-b3cf-4f2e-aa22-4315d37c1fcf-labeled-checkbox-2",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "PhD",
+        "labels": [
+          "PhD"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#\\31 d808023-6e83-47a4-9768-205cf82f27cd_7c095807-b3cf-4f2e-aa22-4315d37c1fcf-labeled-checkbox-3",
+        "tag": "input",
+        "type": "checkbox",
+        "name": "MBA",
+        "labels": [
+          "MBA"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_gender-labeled-radio-0",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_gender",
+        "labels": [
+          "Male"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_gender-labeled-radio-1",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_gender",
+        "labels": [
+          "Female"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_gender-labeled-radio-2",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_gender",
+        "labels": [
+          "Decline to self-identify"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-0",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "Hispanic or Latino"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-1",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "White (Not Hispanic or Latino)"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-2",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "Black or African American (Not Hispanic or Latino)"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-3",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "Native Hawaiian or Other Pacific Islander (Not Hispanic or Latino)"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-4",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "Asian (Not Hispanic or Latino)"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-5",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "American Indian or Alaska Native (Not Hispanic or Latino)"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-6",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "Two or More Races (Not Hispanic or Latino)"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race-labeled-radio-7",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_race",
+        "labels": [
+          "Decline to self-identify"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_veteran_status-labeled-radio-0",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_veteran_status",
+        "labels": [
+          "I identify as one or more of the classifications of protected veteran listed above"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_veteran_status-labeled-radio-1",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_veteran_status",
+        "labels": [
+          "I am not a protected veteran"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_veteran_status-labeled-radio-2",
+        "tag": "input",
+        "type": "radio",
+        "name": "d8a850c5-0da1-463c-989d-20b41773f214__systemfield_eeoc_veteran_status",
+        "labels": [
+          "I decline to self-identify for protected veteran status"
+        ],
+        "placeholder": ""
+      },
+      {
+        "selector": "#g-recaptcha-response-100000",
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "g-recaptcha-response",
+        "labels": [],
+        "placeholder": ""
+      }
+    ]
+  }
+}

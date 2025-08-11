@@ -1,0 +1,58 @@
+
+1
+Othman ACHKI othman.achki@durham.ac.uk | (+44) 7824 415916 | GitHub: ABizoman 
+ 
+Education 
+Durham University                               Durham, United Kingdom 
+BSc (Hons) Computer Science                                                           09/2024 - 06/2027 
+Relevant Coursework: (in progress) Programming (gold), Computer Systems, Computational thinking, Algorithms & Data 
+Structures, Mathematics for Computer Science 
+Student Organizations: DUcompsoc, Durhack 
+ 
+HarvardX 
+Certificate: CS50 (online)                      06/2024 - 09/2024 
+ 
+Experience 
+Mouja.ma                                                      Casablanca, Morocco 
+Full-Stack Developer Intern                                                                           June – Sep 2025 
+- Designed and developed a cross-platform mobile app using React Native (TypeScript), Supabase (PostgreSQL, Auth, 
+Storage), and JavaScript. 
+- Built a fully featured booking/reservation system complete with payments and a client/user chat. 
+- Designed and implemented an AI-powered surf spot recommendation system.  
+- After the first 4 weeks as an intern, I was offered a return contract to take the app and website into production. 
+ 
+SixièmeHomme Consulting                                                                  Paris, France 
+AI Engineer Intern                                                              July – Sep 2025 
+- Proposed & Developed 6 proof-of-concept AI pipelines using OpenAI API (LLMs & embeddings), 
+PHP(Symfony), and Supabase to streamline the company’s mission-consultant matching process and 
+automate a plethora of time-consuming & repetitive back-office tasks.  
+- Designed classification systems for job type, seniority, and language, improving niche category accuracy for 
+candidate scoring. 
+- Received a return offer after the initial 4 weeks to take the POCs into full production deployment. 
+ 
+Skills & Projects 
+Programming: C, C++, PHP (Symfony), Python, React Native (TypeScript), PostgreSQL (Supabase), JavaScript, OpenAI 
+API, Swift, SwiftUI, Node.js, express, Flask, TailwindCSS 
+Languages: French (native), English (C1), Arabic (B2), Spanish (B1) 
+ 
+AI CV - Job Description Scorer 
+Passion Project | Python, Transformers, BERT, NLP, Scikit-learn                      2025 
+- Built a fine-tuned BERT model to score CV–job description compatibility (85%+ accuracy), with offline semantic 
+similarity parsing and embedding. 
+ 
+Occurrence List DPLL Sat Solver                             
+Academic Project | Python, Brython, JavaScript                           2025                             
+- Created a DPLL SAT solver from scratch with optimized branching and occurrence lists (~50% faster), deployed in-
+browser via Brython. 
+ 
+SampleRecorder                                                                
+Audio Programming | Open-Source | macOS App | Swift, Core Audio Taps                    2025 
+Graphic 3-Band EQ 
+Audio Programming | C++ | JUCE framework                   2024-2025 
+ 
+Voluntary Experience 
+AMIS DES ECOLE – Impact Morocco                                Morocco 
+Project Manager, Member                     10/2021 – 05/2022 
+- Led a $33k fundraising project to build a classroom and sanitation block at a rural girls’ boarding school; coordinated 
+NGOs and 50+ international volunteers. 
+Interests: Surfing, Music (guitar & voice), Cycling, Swimming, Literature, Cinema  

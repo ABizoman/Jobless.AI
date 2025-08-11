@@ -1,0 +1,64 @@
+{
+  "mappings": [
+    {
+      "selector": "#_systemfield_name",
+      "targetField": "firstName",
+      "confidence": 0.9
+    },
+    {
+      "selector": "#_systemfield_name",
+      "targetField": "lastName",
+      "confidence": 0.9
+    },
+    {
+      "selector": "#_systemfield_email",
+      "targetField": "email",
+      "confidence": 1
+    },
+    {
+      "selector": "#f97fcb39-1241-4843-962d-3fb3eb11465b",
+      "targetField": "phone",
+      "confidence": 1
+    },
+    {
+      "selector": "#_systemfield_resume",
+      "targetField": "resumeUpload",
+      "confidence": 1
+    },
+    {
+      "selector": "#ed097708-dc0d-4601-8681-87fc033e163a",
+      "targetField": "linkedin",
+      "confidence": 0.95
+    },
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "targetField": "location",
+      "confidence": 0.7
+    }
+  ],
+  "transforms": {
+    "phone": {
+      "value": "+44 7824 415916",
+      "reason": "Phone number is already in international format; no transformation needed.",
+      "applied": false
+    }
+  },
+  "coverLetter": {
+    "present": true,
+    "text": "Dear Notion Hiring Team,\n\nI am excited to apply for the Software Engineer, AI Intern position for Summer 2026. With a strong background in AI and software engineering, I am eager to contribute to Notion’s innovative projects. I am comfortable working in hybrid environments and am willing to relocate to New York or San Francisco as required. My experience with large language models and AI technologies aligns well with the role’s requirements. I look forward to the opportunity to collaborate with your team and help drive impactful AI solutions.\n\nThank you for considering my application.\n\nBest regards,\nOthman Achki"
+  },
+  "unmatched": [
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "reason": "File input without name or id; likely a resume upload but cannot confirm."
+    },
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "reason": "No name or id attribute; location field inferred but confidence is moderate."
+    }
+  ],
+  "meta": {
+    "atsGuess": "unknown",
+    "notes": "Mappings rely primarily on id and name attributes for high confidence. The full name field is a single input; splitting into first and last name may require additional logic on the client side. Cover letter generated based on job description and applicant profile."
+  }
+}

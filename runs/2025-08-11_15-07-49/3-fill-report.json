@@ -1,0 +1,47 @@
+{
+  "filled": [
+    {
+      "selector": "#_systemfield_name",
+      "field": "firstName",
+      "value": "Othman"
+    },
+    {
+      "selector": "#_systemfield_name",
+      "field": "lastName",
+      "value": "Achki"
+    },
+    {
+      "selector": "#_systemfield_email",
+      "field": "email",
+      "value": "othman.achki@durham.ac.uk"
+    },
+    {
+      "selector": "#f97fcb39-1241-4843-962d-3fb3eb11465b",
+      "field": "phone",
+      "value": "+44 7824 415916"
+    },
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "field": "location",
+      "value": "Durham, UK"
+    },
+    {
+      "selector": "#_systemfield_resume",
+      "field": "resumeUpload",
+      "value": "./CVs/Othman ACHKI CV PDF.pdf"
+    }
+  ],
+  "skipped": [
+    {
+      "selector": "#ed097708-dc0d-4601-8681-87fc033e163a",
+      "field": "linkedin",
+      "reason": "No value in profile"
+    }
+  ],
+  "warnings": [
+    {
+      "selector": "#43cb6441-7f5f-4e10-83e9-82dd1b472ef4",
+      "message": "Failed to fill coverLetter: Page.fill: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': '#43cb6441-7f5f-4e10-83e9-82dd1b472ef4' is not a valid selector.\n    at query (<anonymous>:5006:41)\n    at <anonymous>:5016:7\n    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)\n    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)\n    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)\n    at <anonymous>:4831:29\n    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)\n    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)\n    at Object.query (<anonymous>:5038:44)\n    at <anonymous>:4996:21\nCall log:\n  - waiting for locator(\"#43cb6441-7f5f-4e10-83e9-82dd1b472ef4\")\n"
+    }
+  ]
+}

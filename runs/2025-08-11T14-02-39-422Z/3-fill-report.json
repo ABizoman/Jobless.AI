@@ -1,0 +1,41 @@
+{
+  "filled": [
+    {
+      "selector": "#_systemfield_name",
+      "field": "firstName",
+      "value": "Othman"
+    },
+    {
+      "selector": "#_systemfield_name",
+      "field": "lastName",
+      "value": "Achki"
+    },
+    {
+      "selector": "#_systemfield_email",
+      "field": "email",
+      "value": "othman.achki@durham.ac.uk"
+    },
+    {
+      "selector": "#f97fcb39-1241-4843-962d-3fb3eb11465b",
+      "field": "phone",
+      "value": "+44 7824 415916"
+    },
+    {
+      "selector": "#_systemfield_resume",
+      "field": "resumeUpload",
+      "value": "./CVs/Othman ACHKI CV PDF.pdf"
+    },
+    {
+      "selector": "#ed097708-dc0d-4601-8681-87fc033e163a",
+      "field": "linkedin",
+      "value": "https://linkedin.com/in/othman"
+    },
+    {
+      "selector": "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "field": "location",
+      "value": "Durham, UK"
+    }
+  ],
+  "skipped": [],
+  "warnings": []
+}
