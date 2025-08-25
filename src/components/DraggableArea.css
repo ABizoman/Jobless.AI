@@ -1,0 +1,16 @@
+.draggable-area {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  z-index: 999;
+  cursor: move;
+  -webkit-app-region: drag;
+  /* This CSS property makes the area draggable on macOS */
+}
+
+/* Make sure traffic lights are not draggable */
+.traffic-lights {
+  -webkit-app-region: no-drag;
+}
